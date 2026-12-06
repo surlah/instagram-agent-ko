@@ -1,0 +1,2183 @@
+{
+  "version": "3-ko",
+  "note": "원문 영어 AI투 사전(154개 항목)에 한국어 AI투·번역투를 더한 합본입니다. words/phrases는 자동 치환, structures는 플래그만 합니다(문장 모양은 판단이 필요해서). 한국어 항목은 'ko': true이며, 조사가 붙은 형태('솔루션을')도 잡고 조사는 보존합니다. 가운뎃점(·)은 한국어에서 정상 표기라 치환 목록에서 뺐습니다. 원문: Jakeschincariol/instagram-agent-skill (MIT).",
+  "invisible": [
+    {
+      "cp": "U+200B",
+      "name": "ZERO WIDTH SPACE",
+      "action": "delete"
+    },
+    {
+      "cp": "U+200C",
+      "name": "ZERO WIDTH NON-JOINER",
+      "action": "delete"
+    },
+    {
+      "cp": "U+200D",
+      "name": "ZERO WIDTH JOINER",
+      "action": "delete"
+    },
+    {
+      "cp": "U+2060",
+      "name": "WORD JOINER",
+      "action": "delete"
+    },
+    {
+      "cp": "U+FEFF",
+      "name": "ZERO WIDTH NO-BREAK SPACE / BOM",
+      "action": "delete"
+    },
+    {
+      "cp": "U+00AD",
+      "name": "SOFT HYPHEN",
+      "action": "delete"
+    },
+    {
+      "cp": "U+180E",
+      "name": "MONGOLIAN VOWEL SEPARATOR",
+      "action": "delete"
+    },
+    {
+      "cp": "U+061C",
+      "name": "ARABIC LETTER MARK",
+      "action": "delete"
+    },
+    {
+      "cp": "U+200E",
+      "name": "LEFT-TO-RIGHT MARK",
+      "action": "delete"
+    },
+    {
+      "cp": "U+200F",
+      "name": "RIGHT-TO-LEFT MARK",
+      "action": "delete"
+    },
+    {
+      "cp": "U+E0000-U+E007F",
+      "name": "TAG CHARACTERS (invisible ASCII smuggling)",
+      "action": "delete"
+    },
+    {
+      "cp": "U+00A0",
+      "name": "NO-BREAK SPACE",
+      "action": "space"
+    },
+    {
+      "cp": "U+202F",
+      "name": "NARROW NO-BREAK SPACE",
+      "action": "space"
+    },
+    {
+      "cp": "U+2009",
+      "name": "THIN SPACE",
+      "action": "space"
+    },
+    {
+      "cp": "U+2007",
+      "name": "FIGURE SPACE",
+      "action": "space"
+    },
+    {
+      "cp": "U+2003",
+      "name": "EM SPACE",
+      "action": "space"
+    },
+    {
+      "cp": "U+2002",
+      "name": "EN SPACE",
+      "action": "space"
+    },
+    {
+      "cp": "U+2063",
+      "name": "INVISIBLE SEPARATOR",
+      "action": "delete"
+    },
+    {
+      "cp": "U+3164",
+      "name": "HANGUL FILLER (한글 채움 문자)",
+      "action": "delete"
+    },
+    {
+      "cp": "U+FFA0",
+      "name": "HALFWIDTH HANGUL FILLER",
+      "action": "delete"
+    },
+    {
+      "cp": "U+115F",
+      "name": "HANGUL CHOSEONG FILLER",
+      "action": "delete"
+    },
+    {
+      "cp": "U+1160",
+      "name": "HANGUL JUNGSEONG FILLER",
+      "action": "delete"
+    }
+  ],
+  "typographic": [
+    {
+      "from": "—",
+      "name": "EM DASH",
+      "to": ", "
+    },
+    {
+      "from": "–",
+      "name": "EN DASH",
+      "to": "-"
+    },
+    {
+      "from": "‘",
+      "name": "LEFT SINGLE QUOTE",
+      "to": "'"
+    },
+    {
+      "from": "’",
+      "name": "RIGHT SINGLE QUOTE",
+      "to": "'"
+    },
+    {
+      "from": "“",
+      "name": "LEFT DOUBLE QUOTE",
+      "to": "\""
+    },
+    {
+      "from": "”",
+      "name": "RIGHT DOUBLE QUOTE",
+      "to": "\""
+    },
+    {
+      "from": "…",
+      "name": "HORIZONTAL ELLIPSIS",
+      "to": "..."
+    },
+    {
+      "from": "′",
+      "name": "PRIME",
+      "to": "'"
+    },
+    {
+      "from": "•",
+      "name": "BULLET",
+      "to": "-"
+    },
+    {
+      "from": "→",
+      "name": "RIGHTWARDS ARROW",
+      "to": "->"
+    },
+    {
+      "from": "，",
+      "name": "FULLWIDTH COMMA",
+      "to": ",",
+      "ko": true
+    },
+    {
+      "from": "．",
+      "name": "FULLWIDTH FULL STOP",
+      "to": ".",
+      "ko": true
+    },
+    {
+      "from": "！",
+      "name": "FULLWIDTH EXCLAMATION",
+      "to": "!",
+      "ko": true
+    },
+    {
+      "from": "？",
+      "name": "FULLWIDTH QUESTION",
+      "to": "?",
+      "ko": true
+    },
+    {
+      "from": "：",
+      "name": "FULLWIDTH COLON",
+      "to": ":",
+      "ko": true
+    },
+    {
+      "from": "；",
+      "name": "FULLWIDTH SEMICOLON",
+      "to": ";",
+      "ko": true
+    },
+    {
+      "from": "（",
+      "name": "FULLWIDTH PAREN OPEN",
+      "to": "(",
+      "ko": true
+    },
+    {
+      "from": "）",
+      "name": "FULLWIDTH PAREN CLOSE",
+      "to": ")",
+      "ko": true
+    },
+    {
+      "from": "～",
+      "name": "FULLWIDTH TILDE",
+      "to": "~",
+      "ko": true
+    },
+    {
+      "from": "∼",
+      "name": "TILDE OPERATOR",
+      "to": "~",
+      "ko": true
+    },
+    {
+      "from": "⋯",
+      "name": "MIDLINE HORIZONTAL ELLIPSIS",
+      "to": "...",
+      "ko": true
+    },
+    {
+      "from": "。",
+      "name": "IDEOGRAPHIC FULL STOP",
+      "to": ".",
+      "ko": true
+    },
+    {
+      "from": "％",
+      "name": "FULLWIDTH PERCENT",
+      "to": "%",
+      "ko": true
+    },
+    {
+      "from": "＃",
+      "name": "FULLWIDTH NUMBER SIGN",
+      "to": "#",
+      "ko": true
+    },
+    {
+      "from": "＆",
+      "name": "FULLWIDTH AMPERSAND",
+      "to": "&",
+      "ko": true
+    },
+    {
+      "from": "＋",
+      "name": "FULLWIDTH PLUS",
+      "to": "+",
+      "ko": true
+    },
+    {
+      "from": "　",
+      "name": "IDEOGRAPHIC SPACE",
+      "to": " ",
+      "ko": true
+    }
+  ],
+  "words": [
+    {
+      "find": "delve into",
+      "replace": "look at",
+      "family": "verbs"
+    },
+    {
+      "find": "delve",
+      "replace": "look",
+      "family": "verbs"
+    },
+    {
+      "find": "dive deep into",
+      "replace": "get into",
+      "family": "verbs"
+    },
+    {
+      "find": "deep dive",
+      "replace": "breakdown",
+      "family": "nouns"
+    },
+    {
+      "find": "leverage",
+      "replace": "use",
+      "family": "verbs"
+    },
+    {
+      "find": "leveraging",
+      "replace": "using",
+      "family": "verbs"
+    },
+    {
+      "find": "utilize",
+      "replace": "use",
+      "family": "verbs"
+    },
+    {
+      "find": "utilizing",
+      "replace": "using",
+      "family": "verbs"
+    },
+    {
+      "find": "harness",
+      "replace": "use",
+      "family": "verbs"
+    },
+    {
+      "find": "embark on",
+      "replace": "start",
+      "family": "verbs"
+    },
+    {
+      "find": "foster",
+      "replace": "build",
+      "family": "verbs"
+    },
+    {
+      "find": "facilitate",
+      "replace": "help",
+      "family": "verbs"
+    },
+    {
+      "find": "showcase",
+      "replace": "show",
+      "family": "verbs"
+    },
+    {
+      "find": "unlock",
+      "replace": "get",
+      "family": "verbs"
+    },
+    {
+      "find": "elevate",
+      "replace": "improve",
+      "family": "verbs"
+    },
+    {
+      "find": "streamline",
+      "replace": "simplify",
+      "family": "verbs"
+    },
+    {
+      "find": "spearhead",
+      "replace": "lead",
+      "family": "verbs"
+    },
+    {
+      "find": "underscore",
+      "replace": "show",
+      "family": "verbs"
+    },
+    {
+      "find": "underscores",
+      "replace": "shows",
+      "family": "verbs"
+    },
+    {
+      "find": "cultivate",
+      "replace": "build",
+      "family": "verbs"
+    },
+    {
+      "find": "amplify",
+      "replace": "boost",
+      "family": "verbs"
+    },
+    {
+      "find": "curate",
+      "replace": "pick",
+      "family": "verbs"
+    },
+    {
+      "find": "curated",
+      "replace": "picked",
+      "family": "verbs"
+    },
+    {
+      "find": "empower",
+      "replace": "let",
+      "family": "verbs"
+    },
+    {
+      "find": "revolutionize",
+      "replace": "change",
+      "family": "verbs"
+    },
+    {
+      "find": "transformative",
+      "replace": "big",
+      "family": "adjectives"
+    },
+    {
+      "find": "robust",
+      "replace": "solid",
+      "family": "adjectives"
+    },
+    {
+      "find": "seamless",
+      "replace": "clean",
+      "family": "adjectives"
+    },
+    {
+      "find": "seamlessly",
+      "replace": "cleanly",
+      "family": "adjectives"
+    },
+    {
+      "find": "pivotal",
+      "replace": "key",
+      "family": "adjectives"
+    },
+    {
+      "find": "crucial",
+      "replace": "important",
+      "family": "adjectives"
+    },
+    {
+      "find": "vital",
+      "replace": "important",
+      "family": "adjectives"
+    },
+    {
+      "find": "comprehensive",
+      "replace": "complete",
+      "family": "adjectives"
+    },
+    {
+      "find": "cutting-edge",
+      "replace": "new",
+      "family": "adjectives"
+    },
+    {
+      "find": "game-changing",
+      "replace": "big",
+      "family": "adjectives"
+    },
+    {
+      "find": "game-changer",
+      "replace": "big deal",
+      "family": "nouns"
+    },
+    {
+      "find": "groundbreaking",
+      "replace": "new",
+      "family": "adjectives"
+    },
+    {
+      "find": "unparalleled",
+      "replace": "unmatched",
+      "family": "adjectives"
+    },
+    {
+      "find": "invaluable",
+      "replace": "useful",
+      "family": "adjectives"
+    },
+    {
+      "find": "meticulous",
+      "replace": "careful",
+      "family": "adjectives"
+    },
+    {
+      "find": "meticulously",
+      "replace": "carefully",
+      "family": "adjectives"
+    },
+    {
+      "find": "myriad of",
+      "replace": "many",
+      "family": "adjectives"
+    },
+    {
+      "find": "myriad",
+      "replace": "many",
+      "family": "adjectives"
+    },
+    {
+      "find": "multifaceted",
+      "replace": "complicated",
+      "family": "adjectives"
+    },
+    {
+      "find": "holistic",
+      "replace": "whole",
+      "family": "adjectives"
+    },
+    {
+      "find": "bespoke",
+      "replace": "custom",
+      "family": "adjectives"
+    },
+    {
+      "find": "innovative",
+      "replace": "new",
+      "family": "adjectives"
+    },
+    {
+      "find": "profound",
+      "replace": "big",
+      "family": "adjectives"
+    },
+    {
+      "find": "remarkable",
+      "replace": "notable",
+      "family": "adjectives"
+    },
+    {
+      "find": "compelling",
+      "replace": "convincing",
+      "family": "adjectives"
+    },
+    {
+      "find": "tapestry",
+      "replace": "mix",
+      "family": "nouns"
+    },
+    {
+      "find": "realm",
+      "replace": "world",
+      "family": "nouns"
+    },
+    {
+      "find": "landscape",
+      "replace": "market",
+      "family": "nouns"
+    },
+    {
+      "find": "journey",
+      "replace": "process",
+      "family": "nouns"
+    },
+    {
+      "find": "testament to",
+      "replace": "proof of",
+      "family": "nouns"
+    },
+    {
+      "find": "cornerstone",
+      "replace": "base",
+      "family": "nouns"
+    },
+    {
+      "find": "beacon",
+      "replace": "signal",
+      "family": "nouns"
+    },
+    {
+      "find": "paradigm",
+      "replace": "model",
+      "family": "nouns"
+    },
+    {
+      "find": "synergy",
+      "replace": "overlap",
+      "family": "nouns"
+    },
+    {
+      "find": "ecosystem",
+      "replace": "system",
+      "family": "nouns"
+    },
+    {
+      "find": "treasure trove",
+      "replace": "pile",
+      "family": "nouns"
+    },
+    {
+      "find": "plethora of",
+      "replace": "lots of",
+      "family": "nouns"
+    },
+    {
+      "find": "plethora",
+      "replace": "lots",
+      "family": "nouns"
+    },
+    {
+      "find": "arsenal",
+      "replace": "set",
+      "family": "nouns"
+    },
+    {
+      "find": "north star",
+      "replace": "goal",
+      "family": "nouns"
+    },
+    {
+      "find": "moreover",
+      "replace": "also",
+      "family": "connectives"
+    },
+    {
+      "find": "furthermore",
+      "replace": "also",
+      "family": "connectives"
+    },
+    {
+      "find": "additionally",
+      "replace": "also",
+      "family": "connectives"
+    },
+    {
+      "find": "nevertheless",
+      "replace": "still",
+      "family": "connectives"
+    },
+    {
+      "find": "consequently",
+      "replace": "so",
+      "family": "connectives"
+    },
+    {
+      "find": "thus",
+      "replace": "so",
+      "family": "connectives"
+    },
+    {
+      "find": "hence",
+      "replace": "so",
+      "family": "connectives"
+    },
+    {
+      "find": "notably",
+      "replace": "",
+      "family": "connectives"
+    },
+    {
+      "find": "importantly",
+      "replace": "",
+      "family": "connectives"
+    },
+    {
+      "find": "ultimately",
+      "replace": "in the end",
+      "family": "connectives"
+    },
+    {
+      "find": "in essence",
+      "replace": "basically",
+      "family": "connectives"
+    },
+    {
+      "find": "in conclusion",
+      "replace": "so",
+      "family": "connectives"
+    },
+    {
+      "find": "when it comes to",
+      "replace": "with",
+      "family": "connectives"
+    },
+    {
+      "find": "in order to",
+      "replace": "to",
+      "family": "connectives"
+    },
+    {
+      "find": "a wide range of",
+      "replace": "many",
+      "family": "connectives"
+    },
+    {
+      "find": "it is worth noting that",
+      "replace": "note that",
+      "family": "connectives"
+    },
+    {
+      "find": "supercharge",
+      "replace": "speed up",
+      "family": "verbs"
+    },
+    {
+      "find": "skyrocket",
+      "replace": "raise",
+      "family": "verbs"
+    },
+    {
+      "find": "unleash",
+      "replace": "release",
+      "family": "verbs"
+    },
+    {
+      "find": "effortlessly",
+      "replace": "easily",
+      "family": "adjectives"
+    },
+    {
+      "find": "captivating",
+      "replace": "interesting",
+      "family": "adjectives"
+    },
+    {
+      "find": "stunning",
+      "replace": "good",
+      "family": "adjectives"
+    },
+    {
+      "find": "breathtaking",
+      "replace": "striking",
+      "family": "adjectives"
+    },
+    {
+      "find": "iconic",
+      "replace": "known",
+      "family": "adjectives"
+    },
+    {
+      "find": "must-have",
+      "replace": "worth having",
+      "family": "adjectives"
+    },
+    {
+      "find": "no-brainer",
+      "replace": "obvious",
+      "family": "nouns"
+    },
+    {
+      "find": "hidden gem",
+      "replace": "good one",
+      "family": "nouns"
+    },
+    {
+      "find": "secret sauce",
+      "replace": "the actual method",
+      "family": "nouns"
+    },
+    {
+      "find": "ultimate guide",
+      "replace": "guide",
+      "family": "nouns"
+    },
+    {
+      "find": "level up",
+      "replace": "improve",
+      "family": "verbs"
+    },
+    {
+      "find": "hack",
+      "replace": "trick",
+      "family": "nouns"
+    },
+    {
+      "find": "활용하세요",
+      "replace": "쓰세요",
+      "family": "verbs",
+      "ko": true
+    },
+    {
+      "find": "활용합니다",
+      "replace": "씁니다",
+      "family": "verbs",
+      "ko": true
+    },
+    {
+      "find": "활용하면",
+      "replace": "쓰면",
+      "family": "verbs",
+      "ko": true
+    },
+    {
+      "find": "활용한",
+      "replace": "쓴",
+      "family": "verbs",
+      "ko": true
+    },
+    {
+      "find": "제공합니다",
+      "replace": "줍니다",
+      "family": "verbs",
+      "ko": true
+    },
+    {
+      "find": "제공하세요",
+      "replace": "드리세요",
+      "family": "verbs",
+      "ko": true
+    },
+    {
+      "find": "진행합니다",
+      "replace": "합니다",
+      "family": "verbs",
+      "ko": true
+    },
+    {
+      "find": "진행하세요",
+      "replace": "하세요",
+      "family": "verbs",
+      "ko": true
+    },
+    {
+      "find": "도출했습니다",
+      "replace": "뽑았습니다",
+      "family": "verbs",
+      "ko": true
+    },
+    {
+      "find": "도출",
+      "replace": "뽑기",
+      "family": "verbs",
+      "ko": true
+    },
+    {
+      "find": "최적화된",
+      "replace": "맞춘",
+      "family": "verbs",
+      "ko": true
+    },
+    {
+      "find": "최적화",
+      "replace": "정리",
+      "family": "verbs",
+      "ko": true
+    },
+    {
+      "find": "극대화",
+      "replace": "최대한",
+      "family": "verbs",
+      "ko": true
+    },
+    {
+      "find": "고도화",
+      "replace": "다듬기",
+      "family": "verbs",
+      "ko": true
+    },
+    {
+      "find": "강조합니다",
+      "replace": "말합니다",
+      "family": "verbs",
+      "ko": true
+    },
+    {
+      "find": "시사합니다",
+      "replace": "보여줍니다",
+      "family": "verbs",
+      "ko": true
+    },
+    {
+      "find": "혁신적인",
+      "replace": "새로운",
+      "family": "adjectives",
+      "ko": true
+    },
+    {
+      "find": "획기적인",
+      "replace": "새로운",
+      "family": "adjectives",
+      "ko": true
+    },
+    {
+      "find": "압도적인",
+      "replace": "큰",
+      "family": "adjectives",
+      "ko": true
+    },
+    {
+      "find": "폭발적인",
+      "replace": "큰",
+      "family": "adjectives",
+      "ko": true
+    },
+    {
+      "find": "놀라운",
+      "replace": "대단한",
+      "family": "adjectives",
+      "ko": true
+    },
+    {
+      "find": "매력적인",
+      "replace": "끌리는",
+      "family": "adjectives",
+      "ko": true
+    },
+    {
+      "find": "효율적인",
+      "replace": "빠른",
+      "family": "adjectives",
+      "ko": true
+    },
+    {
+      "find": "체계적인",
+      "replace": "정리된",
+      "family": "adjectives",
+      "ko": true
+    },
+    {
+      "find": "전문적인",
+      "replace": "제대로 된",
+      "family": "adjectives",
+      "ko": true
+    },
+    {
+      "find": "다채로운",
+      "replace": "여러",
+      "family": "adjectives",
+      "ko": true
+    },
+    {
+      "find": "풍부한",
+      "replace": "많은",
+      "family": "adjectives",
+      "ko": true
+    },
+    {
+      "find": "심층적인",
+      "replace": "깊은",
+      "family": "adjectives",
+      "ko": true
+    },
+    {
+      "find": "완벽한",
+      "replace": "제대로 된",
+      "family": "adjectives",
+      "ko": true
+    },
+    {
+      "find": "차별화된",
+      "replace": "다른",
+      "family": "adjectives",
+      "ko": true
+    },
+    {
+      "find": "최상의",
+      "replace": "가장 좋은",
+      "family": "adjectives",
+      "ko": true
+    },
+    {
+      "find": "강력한",
+      "replace": "센",
+      "family": "adjectives",
+      "ko": true
+    },
+    {
+      "find": "유용한",
+      "replace": "쓸모 있는",
+      "family": "adjectives",
+      "ko": true
+    },
+    {
+      "find": "직관적인",
+      "replace": "알아보기 쉬운",
+      "family": "adjectives",
+      "ko": true
+    },
+    {
+      "find": "간편한",
+      "replace": "쉬운",
+      "family": "adjectives",
+      "ko": true
+    },
+    {
+      "find": "편리한",
+      "replace": "쉬운",
+      "family": "adjectives",
+      "ko": true
+    },
+    {
+      "find": "손쉬운",
+      "replace": "쉬운",
+      "family": "adjectives",
+      "ko": true
+    },
+    {
+      "find": "방대한",
+      "replace": "큰",
+      "family": "adjectives",
+      "ko": true
+    },
+    {
+      "find": "무한한",
+      "replace": "끝없는",
+      "family": "adjectives",
+      "ko": true
+    },
+    {
+      "find": "다양한",
+      "replace": "여러",
+      "family": "adjectives",
+      "ko": true
+    },
+    {
+      "find": "수많은",
+      "replace": "많은",
+      "family": "adjectives",
+      "ko": true
+    },
+    {
+      "find": "뛰어난",
+      "replace": "좋은",
+      "family": "adjectives",
+      "ko": true
+    },
+    {
+      "find": "탁월한",
+      "replace": "좋은",
+      "family": "adjectives",
+      "ko": true
+    },
+    {
+      "find": "치명적인",
+      "replace": "큰",
+      "family": "adjectives",
+      "ko": true
+    },
+    {
+      "find": "획일적인",
+      "replace": "비슷한",
+      "family": "adjectives",
+      "ko": true
+    },
+    {
+      "find": "막강한",
+      "replace": "센",
+      "family": "adjectives",
+      "ko": true
+    },
+    {
+      "find": "솔루션",
+      "replace": "해결책",
+      "family": "nouns",
+      "ko": true
+    },
+    {
+      "find": "인사이트",
+      "replace": "통찰",
+      "family": "nouns",
+      "ko": true
+    },
+    {
+      "find": "프로세스",
+      "replace": "과정",
+      "family": "nouns",
+      "ko": true
+    },
+    {
+      "find": "니즈",
+      "replace": "필요",
+      "family": "nouns",
+      "ko": true
+    },
+    {
+      "find": "퍼널",
+      "replace": "흐름",
+      "family": "nouns",
+      "ko": true
+    },
+    {
+      "find": "임팩트",
+      "replace": "영향",
+      "family": "nouns",
+      "ko": true
+    },
+    {
+      "find": "디테일",
+      "replace": "세부",
+      "family": "nouns",
+      "ko": true
+    },
+    {
+      "find": "밸류",
+      "replace": "가치",
+      "family": "nouns",
+      "ko": true
+    },
+    {
+      "find": "리소스",
+      "replace": "자원",
+      "family": "nouns",
+      "ko": true
+    },
+    {
+      "find": "스케줄",
+      "replace": "일정",
+      "family": "nouns",
+      "ko": true
+    },
+    {
+      "find": "로드맵",
+      "replace": "계획",
+      "family": "nouns",
+      "ko": true
+    },
+    {
+      "find": "프레임워크",
+      "replace": "틀",
+      "family": "nouns",
+      "ko": true
+    },
+    {
+      "find": "패러다임",
+      "replace": "방식",
+      "family": "nouns",
+      "ko": true
+    },
+    {
+      "find": "에코시스템",
+      "replace": "환경",
+      "family": "nouns",
+      "ko": true
+    },
+    {
+      "find": "시너지",
+      "replace": "맞물림",
+      "family": "nouns",
+      "ko": true
+    },
+    {
+      "find": "인프라",
+      "replace": "기반",
+      "family": "nouns",
+      "ko": true
+    },
+    {
+      "find": "케이스",
+      "replace": "사례",
+      "family": "nouns",
+      "ko": true
+    },
+    {
+      "find": "꿀팁",
+      "replace": "팁",
+      "family": "nouns",
+      "ko": true
+    },
+    {
+      "find": "필수템",
+      "replace": "필수품",
+      "family": "nouns",
+      "ko": true
+    },
+    {
+      "find": "인생템",
+      "replace": "잘 쓰는 것",
+      "family": "nouns",
+      "ko": true
+    },
+    {
+      "find": "따라서",
+      "replace": "그래서",
+      "family": "connectives",
+      "ko": true
+    },
+    {
+      "find": "그러므로",
+      "replace": "그래서",
+      "family": "connectives",
+      "ko": true
+    },
+    {
+      "find": "그러나",
+      "replace": "하지만",
+      "family": "connectives",
+      "ko": true
+    },
+    {
+      "find": "또한",
+      "replace": "그리고",
+      "family": "connectives",
+      "ko": true
+    },
+    {
+      "find": "나아가",
+      "replace": "그리고",
+      "family": "connectives",
+      "ko": true
+    },
+    {
+      "find": "게다가",
+      "replace": "거기에",
+      "family": "connectives",
+      "ko": true
+    },
+    {
+      "find": "더욱이",
+      "replace": "거기에",
+      "family": "connectives",
+      "ko": true
+    },
+    {
+      "find": "즉",
+      "replace": "결국",
+      "family": "connectives",
+      "ko": true
+    },
+    {
+      "find": "예컨대",
+      "replace": "예를 들어",
+      "family": "connectives",
+      "ko": true
+    },
+    {
+      "find": "아울러",
+      "replace": "그리고",
+      "family": "connectives",
+      "ko": true
+    },
+    {
+      "find": "매우",
+      "replace": "아주",
+      "family": "connectives",
+      "ko": true
+    },
+    {
+      "find": "대단히",
+      "replace": "아주",
+      "family": "connectives",
+      "ko": true
+    },
+    {
+      "find": "상당히",
+      "replace": "꽤",
+      "family": "connectives",
+      "ko": true
+    },
+    {
+      "find": "굉장히",
+      "replace": "아주",
+      "family": "connectives",
+      "ko": true
+    },
+    {
+      "find": "지극히",
+      "replace": "아주",
+      "family": "connectives",
+      "ko": true
+    },
+    {
+      "find": "극히",
+      "replace": "아주",
+      "family": "connectives",
+      "ko": true
+    },
+    {
+      "find": "다소",
+      "replace": "조금",
+      "family": "connectives",
+      "ko": true
+    },
+    {
+      "find": "무수히",
+      "replace": "아주 많이",
+      "family": "connectives",
+      "ko": true
+    }
+  ],
+  "phrases": [
+    {
+      "find": "in today's fast-paced world",
+      "replace": "right now",
+      "family": "openers"
+    },
+    {
+      "find": "in today's digital age",
+      "replace": "right now",
+      "family": "openers"
+    },
+    {
+      "find": "in the ever-evolving landscape of",
+      "replace": "in",
+      "family": "openers"
+    },
+    {
+      "find": "in the ever-changing world of",
+      "replace": "in",
+      "family": "openers"
+    },
+    {
+      "find": "let's face it",
+      "replace": "",
+      "family": "openers"
+    },
+    {
+      "find": "here's the thing",
+      "replace": "",
+      "family": "openers"
+    },
+    {
+      "find": "picture this",
+      "replace": "",
+      "family": "openers"
+    },
+    {
+      "find": "imagine a world where",
+      "replace": "imagine if",
+      "family": "openers"
+    },
+    {
+      "find": "it's no secret that",
+      "replace": "",
+      "family": "openers"
+    },
+    {
+      "find": "we've all been there",
+      "replace": "",
+      "family": "openers"
+    },
+    {
+      "find": "let that sink in",
+      "replace": "",
+      "family": "closers"
+    },
+    {
+      "find": "the choice is yours",
+      "replace": "",
+      "family": "closers"
+    },
+    {
+      "find": "food for thought",
+      "replace": "",
+      "family": "closers"
+    },
+    {
+      "find": "the future is here",
+      "replace": "",
+      "family": "closers"
+    },
+    {
+      "find": "what are your thoughts?",
+      "replace": "",
+      "family": "closers"
+    },
+    {
+      "find": "drop a comment below",
+      "replace": "",
+      "family": "closers"
+    },
+    {
+      "find": "at the end of the day",
+      "replace": "",
+      "family": "closers"
+    },
+    {
+      "find": "needle-moving",
+      "replace": "useful",
+      "family": "closers"
+    },
+    {
+      "find": "move the needle",
+      "replace": "make a difference",
+      "family": "closers"
+    },
+    {
+      "find": "a testament to",
+      "replace": "proof of",
+      "family": "nouns"
+    },
+    {
+      "find": "had the opportunity to",
+      "replace": "got to",
+      "family": "connectives"
+    },
+    {
+      "find": "i am excited to announce",
+      "replace": "",
+      "family": "openers"
+    },
+    {
+      "find": "i'm thrilled to share",
+      "replace": "",
+      "family": "openers"
+    },
+    {
+      "find": "i am humbled to",
+      "replace": "",
+      "family": "openers"
+    },
+    {
+      "find": "without further ado",
+      "replace": "",
+      "family": "openers"
+    },
+    {
+      "find": "buckle up",
+      "replace": "",
+      "family": "openers"
+    },
+    {
+      "find": "the harsh truth is",
+      "replace": "",
+      "family": "openers"
+    },
+    {
+      "find": "spoiler alert",
+      "replace": "",
+      "family": "openers"
+    },
+    {
+      "find": "read that again",
+      "replace": "",
+      "family": "closers"
+    },
+    {
+      "find": "you're welcome",
+      "replace": "",
+      "family": "closers"
+    },
+    {
+      "find": "save this for later",
+      "replace": "",
+      "family": "closers"
+    },
+    {
+      "find": "who's with me",
+      "replace": "",
+      "family": "closers"
+    },
+    {
+      "find": "stop scrolling",
+      "replace": "",
+      "family": "openers"
+    },
+    {
+      "find": "don't scroll past this",
+      "replace": "",
+      "family": "openers"
+    },
+    {
+      "find": "in this video i'm going to show you",
+      "replace": "",
+      "family": "openers"
+    },
+    {
+      "find": "in today's video",
+      "replace": "",
+      "family": "openers"
+    },
+    {
+      "find": "watch till the end",
+      "replace": "",
+      "family": "openers"
+    },
+    {
+      "find": "you won't believe",
+      "replace": "",
+      "family": "openers"
+    },
+    {
+      "find": "nobody is talking about this",
+      "replace": "few people do this",
+      "family": "openers"
+    },
+    {
+      "find": "no one is talking about this",
+      "replace": "few people do this",
+      "family": "openers"
+    },
+    {
+      "find": "this changed everything",
+      "replace": "this worked",
+      "family": "openers"
+    },
+    {
+      "find": "this is your sign to",
+      "replace": "",
+      "family": "openers"
+    },
+    {
+      "find": "little did i know",
+      "replace": "",
+      "family": "connectives"
+    },
+    {
+      "find": "fast forward to today",
+      "replace": "now",
+      "family": "connectives"
+    },
+    {
+      "find": "and just like that",
+      "replace": "",
+      "family": "connectives"
+    },
+    {
+      "find": "the rest is history",
+      "replace": "",
+      "family": "closers"
+    },
+    {
+      "find": "run don't walk",
+      "replace": "",
+      "family": "closers"
+    },
+    {
+      "find": "trust me on this one",
+      "replace": "",
+      "family": "closers"
+    },
+    {
+      "find": "don't sleep on this",
+      "replace": "",
+      "family": "closers"
+    },
+    {
+      "find": "follow for more",
+      "replace": "",
+      "family": "closers"
+    },
+    {
+      "find": "hit follow for more",
+      "replace": "",
+      "family": "closers"
+    },
+    {
+      "find": "double tap if",
+      "replace": "",
+      "family": "closers"
+    },
+    {
+      "find": "tag someone who needs this",
+      "replace": "",
+      "family": "closers"
+    },
+    {
+      "find": "let me know in the comments",
+      "replace": "",
+      "family": "closers"
+    },
+    {
+      "find": "share this with someone who needs it",
+      "replace": "",
+      "family": "closers"
+    },
+    {
+      "find": "the algorithm loves",
+      "replace": "Instagram pushes",
+      "family": "nouns"
+    },
+    {
+      "find": "beat the algorithm",
+      "replace": "get reach",
+      "family": "nouns"
+    },
+    {
+      "find": "go viral overnight",
+      "replace": "get reach",
+      "family": "nouns"
+    },
+    {
+      "find": "결론적으로",
+      "replace": "",
+      "family": "openers",
+      "ko": true
+    },
+    {
+      "find": "요약하자면",
+      "replace": "",
+      "family": "openers",
+      "ko": true
+    },
+    {
+      "find": "정리하자면",
+      "replace": "",
+      "family": "openers",
+      "ko": true
+    },
+    {
+      "find": "이에 따라",
+      "replace": "그래서",
+      "family": "openers",
+      "ko": true
+    },
+    {
+      "find": "이를 통해",
+      "replace": "이걸로",
+      "family": "openers",
+      "ko": true
+    },
+    {
+      "find": "이와 같이",
+      "replace": "이렇게",
+      "family": "openers",
+      "ko": true
+    },
+    {
+      "find": "다시 말해",
+      "replace": "",
+      "family": "openers",
+      "ko": true
+    },
+    {
+      "find": "바꿔 말하면",
+      "replace": "",
+      "family": "openers",
+      "ko": true
+    },
+    {
+      "find": "말하자면",
+      "replace": "",
+      "family": "openers",
+      "ko": true
+    },
+    {
+      "find": "쉽게 말해",
+      "replace": "",
+      "family": "openers",
+      "ko": true
+    },
+    {
+      "find": "여러분도 아시다시피",
+      "replace": "",
+      "family": "openers",
+      "ko": true
+    },
+    {
+      "find": "잘 알려져 있듯이",
+      "replace": "",
+      "family": "openers",
+      "ko": true
+    },
+    {
+      "find": "누구나 알다시피",
+      "replace": "",
+      "family": "openers",
+      "ko": true
+    },
+    {
+      "find": "지금부터",
+      "replace": "",
+      "family": "openers",
+      "ko": true
+    },
+    {
+      "find": "지금부터 알려드리겠습니다",
+      "replace": "",
+      "family": "openers",
+      "ko": true
+    },
+    {
+      "find": "이번 영상에서는",
+      "replace": "",
+      "family": "openers",
+      "ko": true
+    },
+    {
+      "find": "오늘 영상에서는",
+      "replace": "",
+      "family": "openers",
+      "ko": true
+    },
+    {
+      "find": "본격적으로",
+      "replace": "",
+      "family": "openers",
+      "ko": true
+    },
+    {
+      "find": "먼저 알아보겠습니다",
+      "replace": "",
+      "family": "openers",
+      "ko": true
+    },
+    {
+      "find": "살펴보겠습니다",
+      "replace": "봅니다",
+      "family": "openers",
+      "ko": true
+    },
+    {
+      "find": "알아보겠습니다",
+      "replace": "봅니다",
+      "family": "openers",
+      "ko": true
+    },
+    {
+      "find": "소개해 드리겠습니다",
+      "replace": "보여드립니다",
+      "family": "openers",
+      "ko": true
+    },
+    {
+      "find": "정리해 보겠습니다",
+      "replace": "정리합니다",
+      "family": "openers",
+      "ko": true
+    },
+    {
+      "find": "도움이 되셨다면",
+      "replace": "",
+      "family": "openers",
+      "ko": true
+    },
+    {
+      "find": "도움이 되었길 바랍니다",
+      "replace": "",
+      "family": "openers",
+      "ko": true
+    },
+    {
+      "find": "시사하는 바가 큽니다",
+      "replace": "",
+      "family": "openers",
+      "ko": true
+    },
+    {
+      "find": "중요한 것은",
+      "replace": "핵심은",
+      "family": "openers",
+      "ko": true
+    },
+    {
+      "find": "핵심 포인트는",
+      "replace": "핵심은",
+      "family": "openers",
+      "ko": true
+    },
+    {
+      "find": "핵심은 다음과 같습니다",
+      "replace": "핵심은 이렇습니다",
+      "family": "openers",
+      "ko": true
+    },
+    {
+      "find": "다음과 같습니다",
+      "replace": "이렇습니다",
+      "family": "openers",
+      "ko": true
+    },
+    {
+      "find": "위와 같이",
+      "replace": "이렇게",
+      "family": "openers",
+      "ko": true
+    },
+    {
+      "find": "아래와 같이",
+      "replace": "이렇게",
+      "family": "openers",
+      "ko": true
+    },
+    {
+      "find": "다양한 방법으로",
+      "replace": "여러 방법으로",
+      "family": "openers",
+      "ko": true
+    },
+    {
+      "find": "긍정적인 영향을 미칩니다",
+      "replace": "좋아집니다",
+      "family": "openers",
+      "ko": true
+    },
+    {
+      "find": "부정적인 영향을 미칩니다",
+      "replace": "나빠집니다",
+      "family": "openers",
+      "ko": true
+    },
+    {
+      "find": "큰 도움이 됩니다",
+      "replace": "도움이 됩니다",
+      "family": "openers",
+      "ko": true
+    },
+    {
+      "find": "필수적입니다",
+      "replace": "필요합니다",
+      "family": "openers",
+      "ko": true
+    },
+    {
+      "find": "효과적입니다",
+      "replace": "좋습니다",
+      "family": "openers",
+      "ko": true
+    },
+    {
+      "find": "권장드립니다",
+      "replace": "추천합니다",
+      "family": "openers",
+      "ko": true
+    },
+    {
+      "find": "고려해 보시기 바랍니다",
+      "replace": "생각해 보세요",
+      "family": "openers",
+      "ko": true
+    },
+    {
+      "find": "확인하시기 바랍니다",
+      "replace": "확인해 보세요",
+      "family": "openers",
+      "ko": true
+    },
+    {
+      "find": "참고하시기 바랍니다",
+      "replace": "참고하세요",
+      "family": "openers",
+      "ko": true
+    },
+    {
+      "find": "명심하시기 바랍니다",
+      "replace": "기억하세요",
+      "family": "openers",
+      "ko": true
+    },
+    {
+      "find": "스크롤 내리지 마세요",
+      "replace": "",
+      "family": "openers",
+      "ko": true
+    },
+    {
+      "find": "스크롤 멈추지 마세요",
+      "replace": "",
+      "family": "openers",
+      "ko": true
+    },
+    {
+      "find": "끝까지 보세요",
+      "replace": "",
+      "family": "openers",
+      "ko": true
+    },
+    {
+      "find": "마지막까지 보세요",
+      "replace": "",
+      "family": "openers",
+      "ko": true
+    },
+    {
+      "find": "놓치지 마세요",
+      "replace": "",
+      "family": "closers",
+      "ko": true
+    },
+    {
+      "find": "지금 바로 확인해 보세요",
+      "replace": "",
+      "family": "closers",
+      "ko": true
+    },
+    {
+      "find": "지금 바로 시작해 보세요",
+      "replace": "",
+      "family": "closers",
+      "ko": true
+    },
+    {
+      "find": "더 이상 고민하지 마세요",
+      "replace": "",
+      "family": "closers",
+      "ko": true
+    },
+    {
+      "find": "여러분의 선택입니다",
+      "replace": "",
+      "family": "closers",
+      "ko": true
+    },
+    {
+      "find": "생각해 볼 문제입니다",
+      "replace": "",
+      "family": "closers",
+      "ko": true
+    },
+    {
+      "find": "한 번쯤 고민해 볼 만합니다",
+      "replace": "",
+      "family": "closers",
+      "ko": true
+    },
+    {
+      "find": "다음에 또 만나요",
+      "replace": "",
+      "family": "closers",
+      "ko": true
+    },
+    {
+      "find": "이상으로 마치겠습니다",
+      "replace": "",
+      "family": "closers",
+      "ko": true
+    },
+    {
+      "find": "긴 글 읽어주셔서 감사합니다",
+      "replace": "",
+      "family": "closers",
+      "ko": true
+    },
+    {
+      "find": "끝까지 읽어주셔서 감사합니다",
+      "replace": "",
+      "family": "closers",
+      "ko": true
+    },
+    {
+      "find": "도움이 되셨다면 공유해 주세요",
+      "replace": "",
+      "family": "closers",
+      "ko": true
+    },
+    {
+      "find": "팔로우하고 더 보기",
+      "replace": "",
+      "family": "closers",
+      "ko": true
+    },
+    {
+      "find": "태그해서 알려주세요",
+      "replace": "",
+      "family": "closers",
+      "ko": true
+    },
+    {
+      "find": "주변에 공유해 주세요",
+      "replace": "",
+      "family": "closers",
+      "ko": true
+    },
+    {
+      "find": "저장해 두고 나중에 보세요",
+      "replace": "",
+      "family": "closers",
+      "ko": true
+    },
+    {
+      "find": "요즘 뜨는",
+      "replace": "요즘 인기 있는",
+      "family": "openers",
+      "ko": true
+    },
+    {
+      "find": "요즘 대세인",
+      "replace": "요즘 인기 있는",
+      "family": "openers",
+      "ko": true
+    },
+    {
+      "find": "베스트 프랙티스",
+      "replace": "잘 쓰는 방법",
+      "family": "nouns",
+      "ko": true
+    },
+    {
+      "find": "킬러 콘텐츠",
+      "replace": "핵심 콘텐츠",
+      "family": "nouns",
+      "ko": true
+    },
+    {
+      "find": "게임 체인저",
+      "replace": "판을 바꾼 것",
+      "family": "nouns",
+      "ko": true
+    },
+    {
+      "find": "액션 플랜",
+      "replace": "할 일",
+      "family": "nouns",
+      "ko": true
+    },
+    {
+      "find": "핫한",
+      "replace": "인기 있는",
+      "family": "adjectives",
+      "ko": true
+    },
+    {
+      "find": "역대급",
+      "replace": "아주 좋은",
+      "family": "adjectives",
+      "ko": true
+    },
+    {
+      "find": "미친 퀄리티",
+      "replace": "좋은 퀄리티",
+      "family": "adjectives",
+      "ko": true
+    }
+  ],
+  "structures": [
+    {
+      "id": "not-just",
+      "regex": "(?i)\\bit'?s not (?:just|only) [^.!?\\n]{2,60}[,.] it'?s\\b",
+      "name": "\"It's not just X, it's Y\"",
+      "fix": "Say the one thing you actually mean. Delete the setup half."
+    },
+    {
+      "id": "not-only",
+      "regex": "(?i)\\bnot only\\b[^.!?\\n]{2,80}\\bbut also\\b",
+      "name": "\"Not only X but also Y\"",
+      "fix": "Split into two sentences, or drop the weaker half."
+    },
+    {
+      "id": "isnt-about",
+      "regex": "(?i)\\b(?:this|it) is(?:n'?t| not) about [^.!?\\n]{2,60}[.!] it'?s about\\b",
+      "name": "\"It isn't about X. It's about Y.\"",
+      "fix": "Lead with Y. The reversal is the tell."
+    },
+    {
+      "id": "the-result",
+      "regex": "(?i)^\\s*(?:the result|the best part|the kicker|the catch)\\?\\s*$",
+      "name": "One-word rhetorical question line",
+      "fix": "Answer it inline instead of staging a reveal."
+    },
+    {
+      "id": "heres-what",
+      "regex": "(?i)\\bhere'?s what (?:i|we) learned\\b",
+      "name": "\"Here's what I learned\"",
+      "fix": "State the lesson. Skip the announcement."
+    },
+    {
+      "id": "triad",
+      "regex": "(?i)\\b\\w+, \\w+, and \\w+\\.",
+      "name": "Rule-of-three triad",
+      "fix": "Two items or four. Three is the model's default rhythm."
+    },
+    {
+      "id": "rocket",
+      "regex": "[\\U0001F680\\U0001F525\\U0001F4A1\\u2728\\U0001F3AF]",
+      "name": "Rocket / fire / bulb / sparkle / dart emoji",
+      "fix": "One emoji max, and not one of these five."
+    },
+    {
+      "id": "hashtag-wall",
+      "regex": "(?:#\\w+[ \\t]*){5,}",
+      "name": "Hashtag wall (5+)",
+      "fix": "Three hashtags. LinkedIn stopped rewarding the wall."
+    },
+    {
+      "id": "as-an-ai",
+      "regex": "(?i)\\bas an ai\\b|\\bas a language model\\b",
+      "name": "Model self-reference",
+      "fix": "Delete the sentence."
+    },
+    {
+      "id": "in-summary",
+      "regex": "(?i)^\\s*(?:in summary|to summarize|in conclusion)\\b",
+      "name": "Essay-closer opener",
+      "fix": "A post does not need a conclusion paragraph."
+    },
+    {
+      "id": "engagement-bait",
+      "regex": "(?i)\\b(?:agree\\?|thoughts\\?|who else\\b|am i wrong\\?)\\s*$",
+      "name": "Reflex engagement bait",
+      "fix": "Ask a question only you could ask, about the specific thing above it."
+    },
+    {
+      "id": "stop-scroll",
+      "regex": "(?im)^\\s*(?:stop scrolling|don'?t scroll|wait[,.]? don'?t scroll)\\b",
+      "name": "\"Stop scrolling\" opener",
+      "fix": "The scroll-stop has to be the claim itself. Asking for attention is the tell that you have not earned it."
+    },
+    {
+      "id": "in-this-video",
+      "regex": "(?i)\\b(?:in (?:this|today'?s) (?:video|reel|post)|today i'?m going to show you|i'?m going to (?:show|teach) you how)\\b",
+      "name": "Video preamble (\"in this video I'm going to show you\")",
+      "fix": "Delete it and start at the payoff. The first two seconds decide the whole reel."
+    },
+    {
+      "id": "emoji-bullets",
+      "regex": "(?m)^\\s*[\\U0001F300-\\U0001FAFF✅➡⬅✔✨]\\s*\\S",
+      "name": "Emoji bullet list",
+      "fix": "Use a hyphen or a line break. Emoji bullets are the single most template-looking thing in a caption."
+    },
+    {
+      "id": "caps-shout",
+      "regex": "\\b[A-Z]{3,}\\b(?:\\s+\\b[A-Z]{3,}\\b){2,}",
+      "name": "Three or more shouted words in a row",
+      "fix": "Caps are a volume knob, not a highlighter. One word, at most."
+    },
+    {
+      "id": "follow-bait",
+      "regex": "(?i)\\b(?:follow for more|tag someone who|double tap if|share this if|comment below if)\\b",
+      "name": "Reflex follow or tag bait",
+      "fix": "Ask for the one action this post actually earns. The generic ask trains the audience to ignore every ask."
+    },
+    {
+      "id": "not-just-ko",
+      "regex": "(?i)(단순한|그냥)\\s*\\S+\\s*(이|가)\\s*아니라[^.!?\\n]{2,40}(입니다|이에요|예요|거든요)",
+      "name": "‘X가 아니라 Y’ 뒤집기",
+      "fix": "정말 하려는 말 한 가지만 남기세요. 앞 절반은 삭제.",
+      "ko": true
+    },
+    {
+      "id": "not-only-ko",
+      "regex": "(?i)\\S+\\s*(일|을)\\s*뿐만\\s*아니라[^.!?\\n]{2,40}(도|까지)",
+      "name": "‘~뿐만 아니라 ~도’",
+      "fix": "두 문장으로 나누거나 약한 쪽을 버리세요.",
+      "ko": true
+    },
+    {
+      "id": "isnt-about-ko",
+      "regex": "(?i)(그건|이건)\\s*\\S+\\s*문제가\\s*아니라[^.!?\\n]{2,40}문제",
+      "name": "‘X 문제가 아니라 Y 문제’",
+      "fix": "Y부터 말하세요. 뒤집는 구조가 티입니다.",
+      "ko": true
+    },
+    {
+      "id": "result-question-ko",
+      "regex": "(?m)^\\s*(결과는|핵심은|문제는|반전은|정답은)\\?\\s*$",
+      "name": "한 단어 수사적 질문 줄",
+      "fix": "따로 떼지 말고 바로 답을 붙여 쓰세요.",
+      "ko": true
+    },
+    {
+      "id": "heres-what-ko",
+      "regex": "(?i)(배운\\s*점은|느낀\\s*점은)\\s*(다음과\\s*같습니다|이렇습니다)",
+      "name": "‘배운 점은 이렇습니다’",
+      "fix": "교훈을 바로 말하세요. 예고를 빼세요.",
+      "ko": true
+    },
+    {
+      "id": "triad-ko",
+      "regex": "(?m)^[^.!?\\n]{2,30},\\s*[^.!?\\n]{2,30},\\s*[^.!?\\n]{2,30}(입니다|예요|습니다|어요)\\.",
+      "name": "3개 나열 리듬",
+      "fix": "2개나 4개로. 3개는 모델이 가장 좋아하는 리듬입니다.",
+      "ko": true
+    },
+    {
+      "id": "emoji-bullets-ko",
+      "regex": "(?m)^\\s*[\\U0001F300-\\U0001FAFF✅➡⬅✔✨]\\s*\\S",
+      "name": "이모지 불릿 목록",
+      "fix": "하이픈이나 줄바꿈을 쓰세요. 캡션에서 가장 템플릿처럼 보이는 부분입니다.",
+      "ko": true
+    },
+    {
+      "id": "hashtag-wall-ko",
+      "regex": "(?:#\\w+[ \\t]*){5,}",
+      "name": "해시태그 벽(5개 이상)",
+      "fix": "인스타는 2025-12-18부터 게시물당 5개가 상한입니다. 3개면 충분합니다.",
+      "ko": true
+    },
+    {
+      "id": "as-ai-ko",
+      "regex": "(?i)(AI로서|인공지능\\s*비서로서|언어\\s*모델로서)",
+      "name": "모델 자기 언급",
+      "fix": "그 문장을 지우세요.",
+      "ko": true
+    },
+    {
+      "id": "essay-closer-ko",
+      "regex": "(?im)^\\s*(결론적으로|이상으로|마무리하겠습니다|정리하겠습니다)",
+      "name": "에세이 마무리 도입",
+      "fix": "게시물에는 결론 단락이 필요 없습니다.",
+      "ko": true
+    },
+    {
+      "id": "engagement-bait-ko",
+      "regex": "(?i)(어떠세요\\?|어떻게\\s*생각하세요\\?|공감하시나요\\?|여러분은\\?)\\s*$",
+      "name": "반사적 참여 유도",
+      "fix": "바로 위 내용에만 해당하는, 나만 할 수 있는 질문을 하세요.",
+      "ko": true
+    },
+    {
+      "id": "stop-scroll-ko",
+      "regex": "(?im)^\\s*(스크롤\\s*내리지\\s*마|스크롤\\s*멈추|잠깐만\\s*멈춰)",
+      "name": "‘스크롤 멈추지 마세요’ 도입",
+      "fix": "멈추게 하는 것은 요청이 아니라 주장 그 자체여야 합니다.",
+      "ko": true
+    },
+    {
+      "id": "in-this-video-ko",
+      "regex": "(?i)(이번\\s*영상에서는|오늘\\s*영상에서는|지금부터\\s*알려\\s*드릴|이\\s*영상에서\\s*보여\\s*드릴)",
+      "name": "영상 예고 도입",
+      "fix": "지우고 결론부터 시작하세요. 첫 2초가 전부를 정합니다.",
+      "ko": true
+    },
+    {
+      "id": "follow-bait-ko",
+      "regex": "(?i)(팔로우\\s*눌러|좋아요\\s*눌러|구독\\s*눌러|태그해서\\s*알려|저장해\\s*두고\\s*나중에)",
+      "name": "반사적 팔로우·태그 요청",
+      "fix": "이 게시물이 실제로 벌어 줄 한 가지 행동만 요청하세요.",
+      "ko": true
+    },
+    {
+      "id": "hedge-ko",
+      "regex": "(?i)(것\\s*같습니다|것\\s*같아요|것으로\\s*보입니다|수\\s*있을\\s*것입니다)",
+      "name": "단정 회피(hedging)",
+      "fix": "확신이 있으면 단정하세요. 캡션에서 ‘~인 것 같아요’는 정보를 지웁니다.",
+      "ko": true
+    }
+  ]
+}
